@@ -1,7 +1,7 @@
 
 // 1. VARIABLES
 let estudiante = "Paola";
-let anios = 28;
+let anios = 29;
 let estaAprendiendoJS = true;
 
 console.log("=== VARIABLES ===");
